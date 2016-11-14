@@ -1,14 +1,14 @@
-Lambda Wold Tasks
+Lambda Wolf Tasks
 
 - Leve Design (Jorge Avalos)
 - Character Design (Jorge Paredes)
-- Music (ya)
+- Music (Dario Acosta)
 - UI (Julio Cesar)
 - Enemy Design/AI (Carlos Miranda)
 - In Game Items (Julio Cesar)
 - Cameras (Jorge Paredes)
-- Story (ya)
-- Animations (Javier Mesa)
-- Models (ya)
+- Story (Tom Fraust)
+- Animations (Javier Meza)
+- Models (Lohug/Freehalletoes)
 - Collectables (pendiente) 
 
