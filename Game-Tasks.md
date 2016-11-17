@@ -10,5 +10,5 @@ Lambda Wolf Tasks
 - Story (Tom Fraust)
 - Animations (Javier Meza)
 - Models (Lohug/Freehalletoes)
-- Collectables (pendiente) 
+- Collectables (Javier Meza) 
 
